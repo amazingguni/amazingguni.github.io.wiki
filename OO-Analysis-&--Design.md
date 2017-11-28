@@ -172,6 +172,7 @@ Application에서 Provided Interface를 구현하여 제공하면, Platform에�
 
 ### Pluggable Object
 
+required interface를 통해 컴퍼넌트/시스템에 전달되는 객체를 의미한다.
 
 ## Deployment Diagram
 
